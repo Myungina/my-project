@@ -1,0 +1,41 @@
+.list-page {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  align-items: start;
+  gap: 32px;
+}
+
+@media (max-width: 768px) {
+  .list-page {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+}
+
+.list-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+}
+
+.list-header .sorts {
+  display: flex;
+  gap: 16px;
+}
+
+.list-header .sorts button {
+  padding: 8px 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.list-header .sorts button:hover,
+.list-header .sorts button[aria-pressed='true'] {
+  color: var(--color-main-color);
+}
+
+.list-header .sorts button[aria-pressed='true'] {
+  font-weight: 700;
+}

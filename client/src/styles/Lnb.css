@@ -1,0 +1,39 @@
+.lnb {
+  position: sticky;
+  top: 24px;
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+}
+
+.lnb a {
+  display: block;
+  padding: 10px 16px;
+  border-radius: var(--radius);
+}
+
+.lnb a:hover {
+  color: var(--color-main-color);
+}
+
+.lnb a:focus-visible {
+  outline-offset: -2px;
+}
+
+.lnb a[aria-current='page'] {
+  background-color: var(--color-main-color);
+  color: #fff;
+  font-weight: 600;
+}
+
+
+@media (max-width: 768px) {
+  .lnb {
+    position: static;
+  }
+
+  .lnb ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+}

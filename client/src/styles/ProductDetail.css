@@ -1,0 +1,29 @@
+.product-detail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+
+.product-detail img {
+}
+
+.product-detail .meta {
+  font-size: 14px;
+  color: #666;
+}
+
+.product-detail .price {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.product-detail .star {
+  color: #f59f00;
+}
+
+@media (max-width: 640px) {
+  .product-detail {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}

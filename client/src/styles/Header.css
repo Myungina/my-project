@@ -1,0 +1,31 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+  padding: 0 20px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.header .logo {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.header .menu,
+.header .user {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 24px;
+}
+
+.header .user {
+  gap: 4px 16px;
+  font-size: 14px;
+}
+
+.header .user a:hover,
+.header .user button:hover {
+  color: var(--color-primary);
+}
